@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loan Calculator | BrightPay Bank</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Outfit:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header><div class="wrap"><nav><a class="logo" href="index.html">Bright<span>Pay</span></a>
+<button id="menu" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+<ul id="links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="loans.html" class=active>Loan Calculator</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div></header>
+<main><section><div class="wrap split"><div class="panel"><h1 style="font-size:2rem">EMI calculator</h1>
+<label for="amount">Loan amount: <span id="amountV"></span></label><input type="range" id="amount" min="100000" max="10000000" step="50000" value="2500000">
+<label for="rate">Interest rate: <span id="rateV"></span></label><input type="range" id="rate" min="6" max="16" step="0.1" value="8.4">
+<label for="years">Tenure: <span id="yearsV"></span></label><input type="range" id="years" min="1" max="30" value="15">
+<div class="result">Monthly EMI<b id="emi"></b><small>Total payable <span id="total"></span> &bull; Interest <span id="interest"></span></small></div></div>
+<div><img src="images/loan.svg" alt="House illustration"><p style="margin-top:18px">Move the sliders to see how amount, rate and tenure change your monthly payment. A longer tenure lowers the EMI but increases the total interest.</p></div></div></section></main><footer><div class="wrap"><p>&copy; 2026 BrightPay Bank. A student mini project built with HTML, CSS and JavaScript.</p></div></footer>
+<script src="js/script.js"></script></body></html>
